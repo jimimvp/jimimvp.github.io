@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Quagmires in SFT-RL Post-Training: When High SFT Scores Mislead and What to Use Instead"
+image: /quagmires.png
 categories: research
 featured: true
 bibkey: kang2026quagmires
